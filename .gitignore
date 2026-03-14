@@ -5,6 +5,7 @@ cat <<EOF > .gitignore
 *.tfstate
 *.tfstate.backup
 *.tfvars
+var.sh
 crash.log
 override.tf
 EOF
